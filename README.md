@@ -54,7 +54,7 @@ The output is a file called `infile` in the current directory: a multiple-matrix
 * **Species setting.** The PLINK call in the script contains `--dog`. For other species change it to the right chromosome set (for example `--chr-set N`) or use `--allow-extra-chr`.
 * **Sample names.** PHYLIP `neighbor` only reads the first 10 characters of a name, so keep sample IDs short and unique.
 * In block mode the number of SNPs can differ between replicates, because chromosomes differ in size.
-* the 20 chromosome is base on intituation, not decided base on maths, so use at least more than 20 chromosome, if you have less, you can use block base methods, like divide chromosome into multiple block like 5 cm, if you can not, just email me, i might help. 
+* the 20 chromosome is base on intituation, not decided base on maths, so use at least more than 20 chromosome, if you have less, you can use block base methods, like divide chromosome into multiple block like 5 cm, if you can not do, just email me, i might help or suggest some ideas. 
 
 ## Use, modification and redistribution
 
