@@ -11,7 +11,7 @@ Performs bootstrap replicates of a PLINK dataset (bed, bim, fam) [http://www.cog
 * Ported to Python 3 (`next(bed)` instead of `bed.next()`, `subprocess.DEVNULL` instead of an unclosed `/dev/null` handle, updated install instructions).
 * New `--mode` option:
   * `snp` (default): resample individual SNPs with replacement (the original behaviour).
-  * `block`: resample whole chromosomes with replacement. The chromosome of each SNP is taken from the first column of the `.bim` file, and SNPs on the same chromosome stay together. This respects linkage between nearby SNPs and gives more realistic (less over-confident) support values than SNP-wise resampling.
+  * `block`: resample whole chromosomes with replacement. The chromosome of each SNP is taken from the first column of the `.bim` file, and SNPs on the same chromosome stay together. This respects linkage between nearby SNPs and gives more realistic (less over-confident) support values than SNP-wise resampling. 
 
 All changes relative to the original script are marked with `>>> ADDED` or `>>> CHANGED` comments in the code.
 
@@ -54,6 +54,7 @@ The output is a file called `infile` in the current directory: a multiple-matrix
 * **Species setting.** The PLINK call in the script contains `--dog`. For other species change it to the right chromosome set (for example `--chr-set N`) or use `--allow-extra-chr`.
 * **Sample names.** PHYLIP `neighbor` only reads the first 10 characters of a name, so keep sample IDs short and unique.
 * In block mode the number of SNPs can differ between replicates, because chromosomes differ in size.
+* the 20 chromosome is base on intituation, not decided base on maths, so use at least more than 20 chromosome, if you have less, you can use block base methods, like divide chromosome into multiple block like 5 cm, if you can not, just email me, i might help. 
 
 ## Use, modification and redistribution
 
