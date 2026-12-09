@@ -61,4 +61,4 @@ The Python 3 port and the `--mode` option added in this fork are shared freely: 
 
 ## Credits
 
-Original script: (https://github.com/pdroslva84/plink_IBS_bootstraps). i have just added the Python 3 funcnality and block-bootstrap option. 
+Original script: (https://github.com/pdroslva84/plink_IBS_bootstraps). i have just added the Python 3 func and block-bootstrap option. 
