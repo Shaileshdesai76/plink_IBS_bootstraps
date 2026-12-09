@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
-###########################
+print("#" * 25) 
 # plink_IBS_bootstraps.py #
-###########################
+print("#" * 25) 
 
 '''
 a script to calculate pairwise distance matrices on a PLINK dataset with bootstrap replicates
