@@ -57,7 +57,7 @@ The output is a file called `infile` in the current directory: a multiple-matrix
 
 ## Use, modification and redistribution
 
-The Python 3 port and the `--mode` option added in this fork are shared freely: you are welcome to use this script, modify it, redistribute it, or build on it for any purpose, with credit to the original author and to this fork. The original script's own licence terms continue to apply to the original code; see the `LICENSE` file in this repository, if there is one, or the original repository.
+The Python 3 port and the `--mode` option added in this fork are shared freely: you are welcome to use this script, modify it, redistribute it, or build on it for any purpose, with credit to the original author and to this fork. The original script's own licence terms continue to apply to the original code; see the `LICENSE` file in this repository. 
 
 ## Credits
 
