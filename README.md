@@ -70,6 +70,7 @@ This part tripped me up at first, so here it is: **`infile` is not a tree, it is
 
 1. Build a neighbor-joining tree for each replicate:
    ```
+   sudo apt install phylip  ## for linux, check for window and mac
    neighbor
    ```
    In the menu press `M` for multiple data sets and type the number of replicates you used, then `Y` to run. You get `outtree` (one tree per replicate) and `outfile`.
