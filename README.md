@@ -103,4 +103,4 @@ Feel free to use it, change it, share it or build on it however you like. If you
 
 ## Credits
 
-The original script is by [original author](add link to the original repository here). The Python 3 port and the block bootstrap option are from me, in this fork.
+The original script is https://github.com/pdroslva84/plink_IBS_bootstraps. The Python 3 port and the block bootstrap option are from me, in this fork.
