@@ -99,7 +99,7 @@ If you also want a tree with proper branch lengths, run `neighbor` once more, wi
 
 ## Using this script
 
-Feel free to use it, change it, share it or build on it however you like. If you share it, please keep a credit to the original author and to this fork. The original script's own licence still applies to the original code, so check the `LICENSE` file in this repository, if there is one, or the original repository.
+Feel free to use it, change it, share it or build on it however you like. If you share it, please keep a credit to the original author and to this fork. The original script's own licence still applies to the original code, so check the `LICENSE` file in this repository.
 
 ## Credits
 
